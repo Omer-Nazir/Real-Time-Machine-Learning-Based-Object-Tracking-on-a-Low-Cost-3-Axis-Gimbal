@@ -1,0 +1,3 @@
+[submodule "Jetson-Gimbal"]
+	path = Jetson-Gimbal
+	url = https://github.com/Omer-Nazir/Jetson-Gimbal.git
